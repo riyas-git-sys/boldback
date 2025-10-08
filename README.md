@@ -172,7 +172,7 @@ Response: Database connection details and statistics
 Environment Variables
 env
 ```
-MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/urlshortener
+MONGODB_URI=YourmongodbUri
 PORT=5000
 NODE_ENV=production
 CLIENT_URL=https://boldfront.vercel.app
